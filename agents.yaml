@@ -168,6 +168,8 @@ agents:
     auto_reroute_rejection_threshold: 4
     # Housekeeping fires at cycle modulo 0 → first slot in each 5h window (~:00)
     housekeeping_offset_cycles: 0
+    linear:
+      teams: ["NEX"]
     docker:
       port: 3476
       api_key: "cheese"
@@ -310,6 +312,8 @@ agents:
     owns_topics: ["research", "investigation", "comparison", "evaluation", "exploration", "temporal", "architecture"]
     # Housekeeping fires at cycle modulo 30 → fourth slot in each 5h window (~:150min offset)
     housekeeping_offset_cycles: 30
+    linear:
+      teams: ["NEX"]
     docker:
       port: 3478
       api_key: "cheese"
